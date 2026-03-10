@@ -1,13 +1,26 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+    //Task №1
+    System.out.println("Task №1:");
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
-    }
+    String firstName = "Ivan";
+    String middleName = "Ivanovich";
+    String lastName = "Ivanov";
+    String fullName = lastName + " " + firstName + " " + middleName;
+    System.out.println("Ф. И. О. сотрудника — " + fullName);
+
+    //Task №2
+    System.out.println("Task №2:");
+
+    fullName = fullName.toUpperCase();
+    System.out.println("Данные Ф. И. О. сотрудника для заполнения отчета — " + fullName);
+
+    //Task №3
+    System.out.println("Task №3:");
+    fullName = "Иванов Семён Семёнович";
+    fullName = fullName.replace("ё", "е");
+
+    //на случай редких имен/фамилий начинающихся с заглавной Ё
+    fullName = fullName.replace("Ё", "Е");
+
+    System.out.println("Данные Ф. И. О. сотрудника — " + fullName);
 }
